@@ -1,7 +1,6 @@
 
 
--- THIS SECTION OF THE CODE IS VIBECODED AND DOESNT FALL UNDER CODE HOURS.
--- IT HELPS TO CENTER TEXT
+-- Center tool helps to center code. (VC)
 
 
 local function get_cols()
